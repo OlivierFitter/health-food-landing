@@ -16,6 +16,7 @@
         <span class="logo-text">Health & Food</span>
       </a>
       <nav class="nav" id="nav-menu" role="navigation">
+        <a href="#demarrer" class="nav-link">Démarrer</a>
         <a href="prevention-nutrition.html" class="nav-link">Prévention</a>
         <a href="socle-scientifique.html" class="nav-link">Socle scientifique</a>
         <a href="https://gemini.google.com/gem/1JkXJu0inudYBo_cH2MyornsUBWQ5kuOS?usp=sharing" target="_blank" rel="noopener" class="nav-cta">Essayer</a>
@@ -49,7 +50,7 @@
               <span>Essayer maintenant</span>
               <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
-            <p class="gem-notice">Health &amp; Food fonctionne dans Gemini, l'assistant de Google : il faut un compte Google, et ce que vous écrivez ou envoyez (textes, photos de repas) part chez Google et est traité selon ses propres règles de confidentialité. <a href="mentions-legales.html#donnees">En savoir plus</a></p>
+            <p class="gem-notice">Health &amp; Food fonctionne dans Gemini, l'assistant de Google : il faut un compte Google, et ce que vous écrivez ou envoyez (textes, photos de repas) part chez Google et est traité selon ses propres règles de confidentialité. <a href="#demarrer">Comment démarrer</a> &middot; <a href="mentions-legales.html#donnees">Vos données</a></p>
             <p class="hero-cta-note">Gratuit &middot; Via Google Gemini &middot; Compte Google requis</p>
           </div>
         </div>
@@ -63,6 +64,59 @@
     </section>
 
     <!-- Comment ça marche — 3 étapes -->
+    <!-- ============ Comment démarrer (compétence Gemini) ============ -->
+    <section class="demarrer" id="demarrer">
+      <div class="container">
+        <h2 class="section-title">Comment démarrer</h2>
+        <p class="demarrer-intro">Health &amp; Food est une <strong>compétence</strong> de Gemini, l'assistant de Google (les anciens « Gems » s'appellent désormais ainsi). Une fois sur Gemini, trois gestes suffisent.</p>
+
+        <div class="demarrer-grid">
+          <ol class="demarrer-steps" id="demarrer-steps">
+            <li data-step="0"><span class="demarrer-num">1</span><div><strong>Cliquez sur « Essayer »</strong><br>Gemini s'ouvre dans un nouvel onglet. Connectez-vous à votre compte Google si besoin.</div></li>
+            <li data-step="1"><span class="demarrer-num">2</span><div><strong>Repérez « health-and-food-ii »</strong><br>Onglet <em>Compétences</em>, rubrique <em>Installées</em>.</div></li>
+            <li data-step="2"><span class="demarrer-num">3</span><div><strong>Cliquez sur les trois points « ⋯ »</strong><br>à droite du nom de la compétence.</div></li>
+            <li data-step="3"><span class="demarrer-num">4</span><div><strong>Cliquez sur « Utiliser »</strong><br>puis décrivez votre repas ou envoyez une photo de votre assiette.</div></li>
+          </ol>
+
+          <div class="demo-phone" aria-hidden="true">
+            <div class="demo-screen" id="demo-screen" data-phase="0">
+              <!-- Écran Compétences -->
+              <div class="demo-view demo-skills">
+                <div class="demo-topbar"><span class="demo-burger"></span><span class="demo-pill">&#9906;&nbsp;&nbsp;+</span></div>
+                <div class="demo-tabs"><span>Découvrir</span><span>Connecteurs</span><span class="on">Compétences</span></div>
+                <div class="demo-h">Compétences</div>
+                <div class="demo-sub">Ajoutez ou créez des compétences pour étendre les capacités de Gemini</div>
+                <div class="demo-label">Installées (1)</div>
+                <div class="demo-row">
+                  <span class="demo-ico">&#9636;</span>
+                  <span class="demo-txt"><b>health-and-food-ii</b><small>Analyse experte des repas…</small></span>
+                  <span class="demo-dots">&middot;&middot;&middot;</span>
+                </div>
+                <div class="demo-menu">
+                  <div class="demo-item demo-use">Utiliser</div>
+                  <div class="demo-item">Modifier avec Gemini</div>
+                  <div class="demo-item">Modifier manuellement</div>
+                  <div class="demo-item">Partager</div>
+                  <div class="demo-item">Télécharger</div>
+                  <div class="demo-item">Désinstaller</div>
+                </div>
+              </div>
+              <!-- Écran conversation -->
+              <div class="demo-view demo-chat">
+                <div class="demo-chat-head">health-and-food-ii</div>
+                <div class="demo-bubble demo-bot">Bonjour ! Décrivez votre repas ou envoyez une photo de votre assiette.</div>
+                <div class="demo-bubble demo-user">Midi : poulet grillé, riz, haricots verts</div>
+                <div class="demo-input">Écrivez ici…</div>
+              </div>
+              <span class="demo-cursor"></span>
+            </div>
+            <button type="button" class="demo-replay" id="demo-replay">Revoir l'animation</button>
+          </div>
+        </div>
+        <p class="demarrer-note">Illustration simplifiée : l'écran de Gemini peut légèrement différer selon votre appareil.</p>
+      </div>
+    </section>
+
     <section class="methode" id="methode">
       <div class="container">
         <div class="section-header">
@@ -337,7 +391,7 @@
             <span>Essayer maintenant</span>
             <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
-          <p class="gem-notice">Health &amp; Food fonctionne dans Gemini, l'assistant de Google : il faut un compte Google, et ce que vous écrivez ou envoyez (textes, photos de repas) part chez Google et est traité selon ses propres règles de confidentialité. <a href="mentions-legales.html#donnees">En savoir plus</a></p>
+          <p class="gem-notice">Health &amp; Food fonctionne dans Gemini, l'assistant de Google : il faut un compte Google, et ce que vous écrivez ou envoyez (textes, photos de repas) part chez Google et est traité selon ses propres règles de confidentialité. <a href="#demarrer">Comment démarrer</a> &middot; <a href="mentions-legales.html#donnees">Vos données</a></p>
           <p class="cta-note-bottom">Accès gratuit via Google Gemini. Health & Food ne remplace pas un médecin — il vous accompagne avec des analyses fiables (adultes 18-65 ans).</p>
         </div>
       </div>

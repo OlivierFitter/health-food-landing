@@ -78,3 +78,55 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+
+// ============ Comment démarrer : animation compétence Gemini ============
+(function () {
+  var screen = document.getElementById('demo-screen');
+  var steps = document.querySelectorAll('#demarrer-steps li');
+  var replay = document.getElementById('demo-replay');
+  if (!screen || !steps.length) return;
+  var cursor = screen.querySelector('.demo-cursor');
+  // phase de l'écran, étape surlignée, durée (ms), clic ?
+  var timeline = [
+    [0, 0, 1800, false],
+    [1, 1, 2200, false],
+    [2, 2, 1400, true],
+    [3, 2, 1400, false],
+    [3, 3, 1500, true],
+    [4, 3, 3200, false]
+  ];
+  var i = 0, timer = null, loops = 0;
+  function show(k) {
+    var t = timeline[k];
+    screen.setAttribute('data-phase', t[0]);
+    steps.forEach(function (li, n) { li.classList.toggle('active', n === t[1]); });
+    if (t[3]) {
+      setTimeout(function () { cursor.classList.remove('click'); void cursor.offsetWidth; cursor.classList.add('click'); }, 850);
+    }
+  }
+  function next() {
+    show(i);
+    var d = timeline[i][2];
+    i = (i + 1) % timeline.length;
+    if (i === 0) loops++;
+    if (loops >= 3) { timer = null; return; } // s'arrête après 3 tours
+    timer = setTimeout(next, d);
+  }
+  function start() { clearTimeout(timer); i = 0; loops = 0; next(); }
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    screen.setAttribute('data-phase', '3');
+    steps.forEach(function (li) { li.classList.add('active'); });
+  } else if ('IntersectionObserver' in window) {
+    var started = false;
+    new IntersectionObserver(function (entries, obs) {
+      if (entries[0].isIntersecting && !started) { started = true; start(); obs.disconnect(); }
+    }, { threshold: 0.3 }).observe(screen);
+  } else { start(); }
+  steps.forEach(function (li, n) {
+    li.addEventListener('click', function () {
+      clearTimeout(timer); timer = null;
+      var k = [0, 1, 2, 4][n]; show(k);
+    });
+  });
+  if (replay) replay.addEventListener('click', start);
+})();
