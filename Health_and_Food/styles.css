@@ -1520,3 +1520,23 @@ a:hover {
   color: var(--text-muted);
   font-style: italic;
 }
+
+/* Avertissement Gemini / Google */
+.gem-notice {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  opacity: 0.75;
+  max-width: 34rem;
+  margin: 0.75rem auto 0;
+}
+.hero-cta .gem-notice { margin-left: 0; text-align: left; }
+.gem-notice a, .footer-links a { color: inherit; text-decoration: underline; }
+.footer-links { margin-top: 0.4rem; font-size: 0.85rem; }
+
+/* Page mentions légales */
+.legal { padding: 7rem 0 4rem; max-width: 46rem; }
+.legal h1 { font-family: var(--font-serif); font-size: 2.2rem; margin-bottom: 1.5rem; }
+.legal h2 { font-size: 1.15rem; margin: 2rem 0 0.6rem; }
+.legal p, .legal li { line-height: 1.6; margin-bottom: 0.6rem; }
+.legal ul { padding-left: 1.2rem; }
+.legal a { text-decoration: underline; }
